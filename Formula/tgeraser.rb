@@ -1,26 +1,26 @@
 class Tgeraser < Formula
-  desc "Delete all your Telegram messages without admin privileges"
+  desc "无需管理员权限即可删除所有 Telegram 消息的命令行工具"
   homepage "https://github.com/WAOR/go-tgeraser"
   license "MIT"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/WAOR/go-tgeraser/releases/download/v0.5.0/tgeraser-darwin-arm64"
-      sha256 "6f6f8e65ade7a3e5a15ac00d6ddf9472d85eaa650cd166d6c4188fe5f03e122f"
+      url "https://github.com/WAOR/go-tgeraser/releases/download/v0.6.0/tgeraser-darwin-arm64"
+      sha256 "cc4c5bcad703a1bf0529eb61bfca61dca9b336b9a5eb4eb60432f7e153f5365c"
     else
-      url "https://github.com/WAOR/go-tgeraser/releases/download/v0.5.0/tgeraser-darwin-amd64"
-      sha256 "5bfca5297e1418736cb75fbac933c634a375690f93f035bdf9dbb2067e6c0163"
+      url "https://github.com/WAOR/go-tgeraser/releases/download/v0.6.0/tgeraser-darwin-amd64"
+      sha256 "b6a50cff8797c808a2eddc992562a37c205edca8bfaed68461eb3af36f472aed"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/WAOR/go-tgeraser/releases/download/v0.5.0/tgeraser-linux-arm64"
-      sha256 "b2e7dcec30b109de1aee3e7302262ba1b264f276c33bbcb6d993ba3d9a1ba491"
+      url "https://github.com/WAOR/go-tgeraser/releases/download/v0.6.0/tgeraser-linux-arm64"
+      sha256 "c77f268a3ad3caffe2923eaf7dba3a72393b6305431c297d6efeb9d7c0840c6b"
     else
-      url "https://github.com/WAOR/go-tgeraser/releases/download/v0.5.0/tgeraser-linux-amd64"
-      sha256 "a89ecbabc4717487661aab543b3572e4a0473470e29c187b8ce1fb7d2a553f0e"
+      url "https://github.com/WAOR/go-tgeraser/releases/download/v0.6.0/tgeraser-linux-amd64"
+      sha256 "c787b8d3ed15f922767488d59fb3024aca8205a03f48add778094cd12979f017"
     end
   end
 
@@ -30,6 +30,6 @@ class Tgeraser < Formula
   end
 
   test do
-    assert_match "tgeraser version", shell_output("#{bin}/tgeraser --version")
+    assert_match "tgeraser 版本", shell_output("#{bin}/tgeraser --version")
   end
 end
